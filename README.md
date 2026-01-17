@@ -1,6 +1,10 @@
 # Calibre CBZ Convertor
 Calibre plugin to convert comic book to cbz (zip) format
 
+# Modify Point
+CBZ(zip) Compress Level is 9(MAX)
+
+
 # How to install
 
 (1) in `Terminal.app` or your prefer command line terminal
